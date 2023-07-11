@@ -5,8 +5,8 @@ The input is read from a space delimited text file
 | 1 | 't' for task
 | 2 | task name, no spaces
 | 3 | duration, hours
-| 4 | window start, day index
-| 5 | window end, day index
+| 4 | window start, hour index 0-based
+| 5 | window end, hour index 1-based
 | 6 | minimum split length, hours
 
 
